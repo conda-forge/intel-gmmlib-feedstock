@@ -10,7 +10,7 @@ source:
   sha256: 9b06d4c6c9b34d634da4cb6a049c783e5e523055373a40b04a967ed9a4cc7957
 
 build:
-  number: 0
+  number: 1
   skip: true  # [not linux]
   run_exports:
     - {{ pin_subpackage("intel-gmmlib", max_pin="x") }}
